@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "currency_consistency": "PASS",
+    "duplicate_rows": "PASS",
+    "extreme_returns": "WARN_REVIEWED",
+    "missing_dates": "PASS",
+    "non_positive_prices": "PASS",
+    "ohlc_relationships": "PASS"
+  },
+  "run_id": "sample_validation_20260101T000000Z",
+  "schema_version": "daily_ohlcv_v1",
+  "synthetic_example": true,
+  "validation_status": "PASS"
+}

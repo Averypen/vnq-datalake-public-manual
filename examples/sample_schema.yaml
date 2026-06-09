@@ -1,0 +1,39 @@
+schema_name: daily_ohlcv_v1
+synthetic_example: true
+fields:
+  - name: date
+    type: date
+    required: true
+  - name: ticker
+    type: string
+    required: true
+  - name: vendor_symbol
+    type: string
+    required: true
+  - name: open
+    type: float
+    required: true
+  - name: high
+    type: float
+    required: true
+  - name: low
+    type: float
+    required: true
+  - name: close
+    type: float
+    required: true
+  - name: volume
+    type: float
+    required: true
+  - name: currency
+    type: string
+    required: true
+  - name: exchange
+    type: string
+    required: true
+  - name: country
+    type: string
+    required: true
+  - name: adjustment_type
+    type: string
+    required: true

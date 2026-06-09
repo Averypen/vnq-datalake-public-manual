@@ -1,10 +1,13 @@
 {
-  "run_id": "sample_datalake_update_20260101T000000Z",
-  "synthetic_example": true,
-  "vendor": "example_vendor",
-  "country": "US",
+  "access_material_included": false,
   "asset_class": "equity",
-  "universe_snapshot_hash": "example_hash",
+  "country": "US",
+  "operation": "incremental_update",
+  "paid_vendor_data_included": false,
+  "run_id": "sample_datalake_update_20260101T000000Z",
   "schema_version": "daily_ohlcv_v1",
-  "validation_status": "PASS"
+  "synthetic_example": true,
+  "universe_snapshot_hash": "example_hash",
+  "validation_status": "PASS",
+  "vendor": "example_vendor"
 }

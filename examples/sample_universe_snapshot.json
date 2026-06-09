@@ -1,0 +1,19 @@
+{
+  "asset_class": "equity",
+  "country": "US",
+  "created_at_utc": "2026-01-01T00:00:00Z",
+  "filters": {
+    "min_average_dollar_volume": 1000000,
+    "min_price": 5
+  },
+  "snapshot_hash": "example_hash",
+  "snapshot_id": "sample_us_equity_snapshot_20260101",
+  "synthetic_example": true,
+  "tickers": [
+    "AAA",
+    "BBB",
+    "CCC",
+    "DDD",
+    "EEE"
+  ]
+}
