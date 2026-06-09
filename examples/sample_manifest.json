@@ -1,0 +1,10 @@
+{
+  "run_id": "sample_datalake_update_20260101T000000Z",
+  "synthetic_example": true,
+  "vendor": "example_vendor",
+  "country": "US",
+  "asset_class": "equity",
+  "universe_snapshot_hash": "example_hash",
+  "schema_version": "daily_ohlcv_v1",
+  "validation_status": "PASS"
+}
